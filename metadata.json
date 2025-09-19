@@ -1,0 +1,5 @@
+{
+  "name": "Live Production Monitor",
+  "description": "A web application that simulates a live production machine interface, providing real-time data monitoring with controls to start, stop, and reset the production cycle.",
+  "requestFramePermissions": []
+}
